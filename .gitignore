@@ -1,0 +1,8 @@
+build/
+build-*/
+.DS_Store
+.cache/
+compile_commands.json
+renders/
+ui_snapshot_*.png
+*.HEIC

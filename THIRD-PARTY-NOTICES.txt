@@ -1,9 +1,15 @@
 Gravity - third-party notices
 =============================
 
-Gravity is built with the JUCE framework, used under the JUCE 9 End User Licence Agreement
-(https://juce.com/legal/juce-9-licence/). It contains the following third-party software,
-each under its own licence reproduced below.
+Gravity is free software under the GNU Affero General Public License v3.0 (see LICENSE).
+
+It is built with the JUCE framework (Copyright (c) Raw Material Software Limited), used under
+JUCE's open-source licence, the GNU Affero General Public License v3.0
+(https://github.com/juce-framework/JUCE/blob/master/LICENSE.md). JUCE is not part of this
+repository; it is downloaded from the official JUCE repository when Gravity is built.
+
+The Gravity binaries contain the following third-party software, each under its own licence
+reproduced below.
 
 This software is based in part on the work of the Independent JPEG Group (jpeglib).
 VST is a registered trademark of Steinberg Media Technologies GmbH.
